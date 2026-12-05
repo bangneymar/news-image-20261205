@@ -1,8 +1,8 @@
 # The World Today — Saturday 5 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261205-7c3aed)](https://make.fun/c/news-image-20261205)
-[![date](https://img.shields.io/badge/date-2026--12--05-blue)](https://make.fun/c/news-image-20261205)
-[![prize](https://img.shields.io/badge/prize-%24100-green)](https://make.fun/c/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/bangneymar/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261205/bangneymar/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 A make.fun entry for the **news-image-20261205** competition: sum up
 5 December's world news in one image.
